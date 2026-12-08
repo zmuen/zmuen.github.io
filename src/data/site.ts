@@ -1,5 +1,5 @@
 export const siteMeta = {
-  name: "Muenzhang",
+  name: "Muenzhang (张沐恩)",
   title: "Muenzhang",
   role: "M.S. Student in Computer Science",
   email: "muen.zhang@gatech.edu",
